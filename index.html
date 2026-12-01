@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emme Lee | Cornell Dyson, Applied Economics and Management</title>
+<meta name="description" content="Emme Lee is a Cornell Dyson student studying Applied Economics and Management, with experience in entrepreneurship and consulting.">
+<meta property="og:title" content="Emme Lee | Cornell Dyson, Applied Economics and Management">
+<meta property="og:image" content="profile.jpg">
+<style>
+:root{
+  --paper:#f4f7fc;
+  --white:#ffffff;
+  --ink:#0f2147;
+  --muted:#52607a;
+  --line:#d3ddee;
+  --accent:#2557b8;
+  --todo:#b45309;
+  --radius:999px;
+  --card:22px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --nav-h:56px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(244,247,252,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h)}
+.brand{font-family:var(--serif);font-size:20px;font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;font-size:15px;text-decoration:none;color:var(--muted);padding:7px 14px;border-radius:999px;background:transparent}
+.nav ul a:hover{color:var(--ink);background:#e4ebf7}
+.nav ul a.active{color:#fff;background:var(--ink)}
+
+/* Hero */
+.hero{padding:48px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(44px,8vw,80px);line-height:1.02;letter-spacing:-.025em;margin:0 0 18px;font-weight:700}
+.hero .title{font-size:clamp(18px,2.4vw,22px);line-height:1.45;margin:0 0 8px;max-width:30ch}
+.hero .sub{color:var(--muted);margin:0 0 28px}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:var(--card);background:var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 22px;border-radius:var(--radius);border:1px solid var(--ink);text-decoration:none;font-size:15px;font-weight:600;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--white)}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost:hover{background:var(--ink);color:var(--white)}
+
+/* Sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:200px 1fr;gap:32px}
+h2{font-family:var(--serif);font-size:26px;line-height:1.2;margin:0;font-weight:700;letter-spacing:-.01em}
+.about p{margin:0 0 14px;max-width:62ch}
+.about p:last-child{margin:0}
+
+/* Experience */
+.job{display:grid;grid-template-columns:160px 1fr;gap:24px;padding:0 0 32px}
+.job:last-child{padding-bottom:0}
+.job .when{color:var(--muted);font-size:15px;padding-top:3px}
+.job h3{font-size:19px;line-height:1.3;margin:0 0 2px;font-weight:700}
+.job .org{color:var(--muted);margin:0 0 10px;font-size:16px}
+.job ul{margin:0;padding-left:20px;max-width:62ch}
+.job li{margin-bottom:6px}
+
+/* Education */
+.edu h3{font-size:19px;margin:0 0 2px}
+.edu p{margin:0 0 4px;color:var(--muted)}
+.grp{font-family:var(--serif);font-size:20px;margin:8px 0 22px;padding-top:28px;border-top:1px solid var(--line)}
+#skills .grp{margin-top:32px}
+.tags.light li{background:transparent}
+
+/* Skills */
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.tags li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--ink);font-size:15px}
+
+/* Contact */
+.contact p{margin:0 0 18px;max-width:52ch}
+.contact .links{display:flex;flex-direction:column;gap:6px;font-size:19px}
+.contact .links a{text-decoration-color:var(--accent);text-underline-offset:4px;text-decoration-thickness:2px;width:fit-content}
+.contact .links a:hover{color:var(--accent)}
+
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+/* Placeholders for facts still needed */
+.todo{outline:1px dashed var(--todo);outline-offset:2px;color:var(--todo);padding:0 4px;border-radius:6px}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .nav .brand{display:none}
+  .nav .wrap{padding:0 14px}
+  .nav ul{width:100%;justify-content:space-between;gap:2px}
+  .nav ul a{font-size:13.5px;padding:7px 9px}
+  .hero{padding:28px 0 40px}
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .photo{order:-1;max-width:260px}
+  .photo img{border-radius:20px}
+  .sec{grid-template-columns:1fr;gap:18px}
+  section{padding:40px 0}
+  .job{grid-template-columns:1fr;gap:2px;padding-bottom:28px}
+  .job .when{order:3;padding:0;margin-top:2px}
+  .btn{flex:1 1 auto;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Emme Lee</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Emme Lee</h1>
+        <p class="title">Applied Economics and Management student at Cornell University</p>
+        <p class="sub">Entrepreneurship, consulting, and strategy. From Chicago, studying in Ithaca.</p>
+        <div class="btns">
+          <a class="btn primary" href="resume.pdf">Download resume</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/ehl72/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="photo">
+        <img src="profile.jpg" alt="Portrait of Emme Lee in a black blazer" width="1000" height="1500" fetchpriority="high">
+      </figure>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <div class="wrap sec">
+      <h2>About</h2>
+      <div>
+        <p>I’m a freshman at Cornell University studying Applied Economics and Management at the Charles H. Dyson School, originally from Chicago.</p>
+        <p>I started my first business, emlejewelry, in eighth grade, and later co-founded Young Minds in Business to introduce youth across the greater Chicago area to entrepreneurship. At Cornell, I consult for businesses and nonprofits through Social Business Consulting and Grub Ventures.</p>
+        <p>Outside of class, you can find me making jewelry, exploring Ithaca, or trying a new coffee shop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap sec">
+      <h2>Experience</h2>
+      <div>
+        <article class="job">
+          <div class="when">Sept 2026 – Present</div>
+          <div>
+            <h3>Analyst</h3>
+            <p class="org">Social Business Consulting, Ithaca, NY</p>
+            <ul><li>Collaborating with a 6-member team to build a diverse talent pipeline for female workers across 84 PGA Tour Superstores.</li><li>Developing a landscape report, recruitment playbook, and NPO recommendations for hiring and fund deployment nationwide.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Sept 2026 – Present</div>
+          <div>
+            <h3>Analyst</h3>
+            <p class="org">Grub Ventures (food and agriculture venture capital consulting group), Ithaca, NY</p>
+            <ul><li>Advising the CEO of Dig Inn on an early-stage delivery and pickup concept for 35 stores across the U.S.</li><li>Analyzing food industry trends, competitors, and locations with a 6-person team to inform the client’s expansion strategy.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">April 2025 – Aug 2026</div>
+          <div>
+            <h3>Co-Founder</h3>
+            <p class="org">Young Minds in Business, Palatine, IL</p>
+            <ul><li>Launched community business fairs attracting 110+ attendees, featuring 55 youth entrepreneurs and 19 student-run businesses.</li><li>Secured sponsorships with Acton Academy and Raising Cane’s to support programs for attendees.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Nov 2024 – Aug 2026</div>
+          <div>
+            <h3>Employee Trainer, Social Media Manager, Barista</h3>
+            <p class="org">K Café &amp; Eats, Schaumburg, IL</p>
+            <ul><li>Started and directed the café’s social media pages and weekly content strategy, reaching a 2M+ audience.</li><li>Hired on the first team of employees, trained 5+ employees, and independently managed and reconciled the cash register.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Feb 2021 – Aug 2026</div>
+          <div>
+            <h3>Founder &amp; Owner</h3>
+            <p class="org">emlejewelry (handmade jewelry business), Palatine, IL</p>
+            <ul><li>Built a handmade jewelry business selling online and at artisan markets, generating 410+ sales and $3K+ in revenue.</li><li>Grew an audience of 30K site visits, 3M+ impressions, and 11K followers through digital marketing.</li></ul>
+          </div>
+        </article>
+        <h3 class="grp">Leadership</h3>
+        <article class="job">
+          <div class="when">Jan 2025 – Present</div>
+          <div>
+            <h3>Founder &amp; Coach</h3>
+            <p class="org">Globe Piranhas Swim Clinic, Globe, AZ</p>
+            <ul><li>Coached a week-long technique clinic for 20+ youth swimmers in an underserved rural mining community.</li><li>Donated swimming gear and curated 55+ videos, workouts, and online resources for 120 members and local leaders.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Aug 2023 – May 2026</div>
+          <div>
+            <h3>Co-President &amp; Marketing Executive</h3>
+            <p class="org">Business Leaders of America / Future Business Leaders of America, Palatine, IL</p>
+            <ul><li>Led a team of 11 executive members through a district-wide transition to a new high school business organization.</li><li>Ran weekly meetings for 175+ members and revamped recruitment marketing, increasing membership by 40%.</li></ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="when">Aug 2022 – Nov 2025</div>
+          <div>
+            <h3>Captain, Varsity Swimmer, Merchandise Designer</h3>
+            <p class="org">William Fremd High School Swim &amp; Dive Team, Palatine, IL</p>
+            <ul><li>Guided the team to a Sectional Championship, 4x Conference titles, and 4x undefeated seasons, a first in the school’s history.</li><li>Led team recaps and monthly bonding events and mediated conflicts for 75 swimmers.</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="edu">
+    <div class="wrap sec">
+      <h2>Education</h2>
+      <div>
+        <h3>Cornell University</h3>
+        <p>The Charles H. Dyson School of Applied Economics and Management, Ithaca, NY</p>
+        <p>Bachelor of Science in Applied Economics and Management. Anticipated graduation: May 2030.</p>
+        <p>Relevant coursework: Business Management &amp; Organization, Spreadsheet Modeling, Macroeconomics.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap sec">
+      <h2>Skills</h2>
+      <div>
+        <ul class="tags">
+          <li>Excel</li><li>PowerPoint</li><li>Word</li><li>Canva</li><li>Procreate</li><li>CapCut</li>
+          <li>Social media content strategy</li><li>Event planning</li><li>Project management</li>
+        </ul>
+        <h3 class="grp">Interests</h3>
+        <ul class="tags light">
+          <li>Entrepreneurship</li><li>Youth business education</li><li>Wire wrapping</li><li>Silversmithing</li><li>Pasta-making</li><li>Baking birthday cakes</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap sec">
+      <h2>Contact</h2>
+      <div>
+        <p>I’m recruiting for finance, consulting, and startup roles. The best way to reach me is email or LinkedIn.</p>
+        <div class="links">
+          <a href="mailto:ehl72@cornell.edu">ehl72@cornell.edu</a>
+          <a href="https://www.linkedin.com/in/ehl72/" target="_blank" rel="noopener">linkedin.com/in/ehl72</a>
+          <a href="resume.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Emme Lee</div>
+</footer>
+
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav ul a'));
+  var map={};
+  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var ids=Object.keys(map);
+  function update(){
+    var y=window.scrollY+80,cur=ids[0];
+    ids.forEach(function(id){var el=document.getElementById(id);if(el&&el.offsetTop<=y)cur=id});
+    if(window.scrollY<80)cur=null;
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=ids[ids.length-1];
+    links.forEach(function(a){a.classList.toggle('active',cur&&map[cur]===a)});
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update);
+  update();
+})();
+</script>
+</body>
+</html>
